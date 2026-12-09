@@ -1,0 +1,12 @@
+services:
+  db:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: blog
+      MYSQL_USER: blog
+      MYSQL_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD}
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:?set DB_ROOT_PASSWORD}
+    ports: ['127.0.0.1:3306:3306']
+    volumes: ['blog-data:/var/lib/mysql']
+volumes:
+  blog-data:

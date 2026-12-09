@@ -1,0 +1,11 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/blog?serverTimezone=UTC&characterEncoding=UTF-8}
+    username: ${DB_USER:blog}
+    password: ${DB_PASSWORD}
+  sql:
+    init:
+      mode: always
+blog:
+  password: ${ADMIN_PASSWORD}
+  secret: ${JWT_SECRET}
