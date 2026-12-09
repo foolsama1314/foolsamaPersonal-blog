@@ -1,4 +1,4 @@
-# 星屿个人博客
+# foolsama个人博客
 
 ## 本地运行
 需要 Java 17+、Maven 3.9+、Node 22、Docker Compose。复制 `.env.example` 为 `.env` 并替换所有密码和 JWT 密钥（例如 openssl rand -hex 32）。
